@@ -1,9 +1,9 @@
 {
-  "appName": "TransElectron",
-  "title": "TransElectron-将网站包装成基于 Electron 的桌面客户端",
+  "appName": "TransAll",
+  "title": "TransAll-你的全能格式转换工具",
   "homeUrl": "https://transall.toolsai.com.cn",
-  "name": "transelectron",
+  "name": "transall",
   "version": "1.0.0",
-  "description": "将网站包装成基于 Electron 的桌面客户端",
-  "productName": "TransElectron"
+  "description": "你的全能格式转换工具",
+  "productName": "TransAll"
 }

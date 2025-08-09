@@ -1,5 +1,5 @@
 {
-  "name": "transelectron",
+  "name": "transall",
   "version": "1.0.0",
   "main": "main.js",
   "scripts": {
@@ -14,7 +14,7 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "将网站包装成基于 Electron 的桌面客户端",
+  "description": "你的全能格式转换工具",
   "devDependencies": {
     "cross-env": "^7.0.3",
     "electron-builder": "^24.13.3",
@@ -26,13 +26,14 @@
     "js-yaml": "^4.1.0"
   },
   "build": {
-    "productName": "TransElectron",
-    "appId": "com.transelectron.electron.app",
+    "productName": "TransAll",
+    "appId": "com.transall.electron.app",
     "publish": [
       {
         "provider": "github",
         "owner": "buaicode",
-        "repo": "TransElectron"
+        "repo": "TransAll-Electron",
+        "releaseType": "release"
       }
     ],
     "mac": {
